@@ -1,2 +1,2 @@
 # Vulpia_Histories
-Scripts and datasheets associated with "A test of persistence reveals ecological causes and evolutionary consequences for population differentiation", Waters and Germain 2023 (submitted)
+Scripts and datasheets associated with "Competition masks signatures of local adaptation and equalizes potential gene flow among populations", Waters and Germain 2026 (submitted)
